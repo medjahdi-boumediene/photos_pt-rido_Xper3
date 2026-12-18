@@ -1,0 +1,1 @@
+# photos_pt-rido_Xper3
